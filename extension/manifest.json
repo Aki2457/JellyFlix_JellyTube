@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "JellyTube for Jellyfin",
+  "version": "0.2.0",
+  "description": "A YouTube-inspired Jellyfin interface with ratings, Shorts, Watch Later, playlists, and offline viewing.",
+  "permissions": [
+    "storage",
+    "unlimitedStorage"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "action": {
+    "default_title": "JellyTube",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "css": [
+        "src/jellytube.css"
+      ],
+      "js": [
+        "src/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

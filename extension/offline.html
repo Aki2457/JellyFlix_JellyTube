@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JellyTube Offline</title>
+    <link rel="stylesheet" href="src/offline.css">
+  </head>
+  <body>
+    <header class="offline-header">
+      <a class="offline-brand" href="offline.html">
+        <span aria-hidden="true">▶</span>
+        <strong>JellyTube Offline</strong>
+      </a>
+      <p>Videos saved on this device</p>
+    </header>
+    <main>
+      <section id="emptyState" class="empty-state" hidden>
+        <div class="empty-icon">↓</div>
+        <h1>No offline videos yet</h1>
+        <p>Open a video in Jellyfin and select <strong>Offline</strong>.</p>
+      </section>
+      <section id="offlineGrid" class="offline-grid" aria-live="polite"></section>
+    </main>
+    <dialog id="playerDialog">
+      <button id="closePlayer" class="close-player" aria-label="Close">×</button>
+      <video id="offlinePlayer" controls playsinline></video>
+      <h2 id="playerTitle"></h2>
+      <p id="playerOverview"></p>
+    </dialog>
+    <script src="offline.js"></script>
+  </body>
+</html>
