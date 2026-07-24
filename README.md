@@ -79,7 +79,7 @@ Jellyfin-Purple:
 </div>
 <br>
 <div class="faq">
-<h2>The UI feels cluttered? try:</h2><h3>Use 67% zoom for better experience on PC</h3>
+<h2>The UI feels cluttered? try:</h2><h3>Use 67% zoom for better experience on PC (Yes, Six-Seven)</h3>
 </div>
 <br>
 <div class="note">
