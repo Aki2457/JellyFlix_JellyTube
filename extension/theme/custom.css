@@ -1,0 +1,108 @@
+/*
+ * JellyTube appearance-only theme for Jellyfin Web.
+ * Paste this file into Dashboard > Branding > Custom CSS.
+ * The Chrome extension adds Likes, Dislikes, Shorts, Watch Later, and Offline.
+ */
+
+:root {
+  --jt-red: #ff0033;
+  --jt-bg: #0f0f0f;
+  --jt-surface: #212121;
+  --jt-text: #f1f1f1;
+  --jt-muted: #aaa;
+  --jt-line: #3f3f3f;
+}
+
+body,
+.skinBody,
+.page {
+  background: var(--jt-bg) !important;
+  color: var(--jt-text) !important;
+  font-family: Roboto, Arial, sans-serif !important;
+}
+
+.skinHeader,
+.skinHeader-withBackground {
+  background: rgba(15, 15, 15, 0.97) !important;
+  box-shadow: none !important;
+  backdrop-filter: blur(12px);
+}
+
+.mainDrawer {
+  background: var(--jt-bg) !important;
+  border-right: 1px solid var(--jt-line);
+}
+
+.navMenuOption {
+  border-radius: 10px !important;
+  color: var(--jt-text) !important;
+  margin: 2px 10px;
+  text-transform: none;
+}
+
+.navMenuOption:hover,
+.navMenuOption-selected {
+  background: #303030 !important;
+}
+
+.navMenuOption-selected .material-icons,
+.emby-tab-button-active {
+  color: var(--jt-red) !important;
+}
+
+.cardBox {
+  background: transparent !important;
+}
+
+.cardScalable,
+.cardImageContainer,
+.cardContent {
+  border-radius: 12px !important;
+  box-shadow: none !important;
+  overflow: hidden;
+}
+
+.cardText {
+  color: var(--jt-text) !important;
+  font-weight: 600;
+  padding-left: 0 !important;
+  text-align: left !important;
+  text-transform: none;
+}
+
+.cardText-secondary,
+.secondaryText,
+.overview {
+  color: var(--jt-muted) !important;
+  font-weight: 400;
+}
+
+.cardOverlayFab-primary,
+.fab,
+.raised.button-submit,
+.playedIndicator,
+.itemProgressBarForeground {
+  background: var(--jt-red) !important;
+}
+
+.emby-input,
+.emby-select,
+.emby-textarea {
+  background: var(--jt-surface) !important;
+  border: 1px solid var(--jt-line) !important;
+  border-radius: 10px !important;
+  color: var(--jt-text) !important;
+}
+
+.emby-input:focus,
+.emby-select:focus,
+.emby-textarea:focus {
+  border-color: var(--jt-red) !important;
+}
+
+.dialog,
+.actionSheet {
+  background: var(--jt-surface) !important;
+  border-radius: 14px !important;
+  color: var(--jt-text) !important;
+}
