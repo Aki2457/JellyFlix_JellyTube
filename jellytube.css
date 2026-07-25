@@ -1,0 +1,13 @@
+:root {
+  --jt-red: #ff0033;
+  --jt-bg: #0f0f0f;
+  --jt-surface: #161616;
+  --jt-surface-2: #272727;
+  --jt-text: #f1f1f1;
+  --jt-muted: #aaa;
+}
+
+body {
+  background-color: var(--jt-bg) !important;
+  color: var(--jt-text) !important;
+}
