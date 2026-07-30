@@ -1,11 +1,10 @@
-# JellyTube for Jellyfin
+<div align="center">
 
-JellyTube gives Jellyfin Web a YouTube-inspired interface.
+# JellyTube
 
-This repository has two product branches:
+A YouTube-inspired custom CSS theme for Jellyfin, forked from JellyFlix.
 
-- `jellytube`: YouTube-style Jellyfin experience
-- `jellyflix`: Netflix-style Jellyfin theme
+</div>
 
 ## JellyTube 0.2.0 features
 
@@ -30,48 +29,12 @@ The ready-made package is available at
 [`extension/dist/jellytube-0.2.0.zip`](extension/dist/jellytube-0.2.0.zip).
 Extract it before using Chrome's **Load unpacked** button.
 
-## Configure Shorts
+To remove the theme, clear the Custom CSS field and save again.
 
-Use either method:
+## Scope
 
-1. Add the Jellyfin tag `Shorts` to short-form videos.
-2. Create a Jellyfin library named `Shorts`.
+This repository currently contains a CSS-only visual theme. CSS can restyle Jellyfin Web, but it cannot implement real dislikes, like/dislike counts, tags as new data, or a Shorts feed. Those features require changes to the Jellyfin web client or a plugin.
 
-Recommended short-video format:
+## Compatibility
 
-- MP4 container
-- H.264 video
-- AAC audio
-- 9:16 portrait aspect ratio
-
-## Configure hashtags
-
-Hashtags can come from:
-
-- The video's Jellyfin **Tags** metadata field
-- Words beginning with `#` in the video's Overview
-
-Selecting a hashtag opens all matching videos available to the signed-in user.
-
-## Appearance-only theme
-
-The repository root retains the original CSS theme files. For the newer
-appearance-only stylesheet, paste
-[`extension/theme/custom.css`](extension/theme/custom.css) into:
-
-`Jellyfin Dashboard > Branding > Custom CSS`
-
-CSS alone cannot provide ratings, Shorts, playlist actions, or offline storage.
-
-## Development
-
-Run the extension checks from the `extension` directory:
-
-```powershell
-npm test
-```
-
-The MIT license inside `extension` applies to the original extension code in
-that directory.
-
-Documentation: [JellyTube Docs](https://jellytube.readme.io/docs/getting-started)
+Verified on Jellyfin Server and Web 10.11.11.
